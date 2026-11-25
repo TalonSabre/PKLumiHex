@@ -1,6 +1,9 @@
 PKLumiHeX - Authored by Red., Updated by PrinceTalon
 https://github.com/TalonSabre/PKLumiHeX/
 
+0.4.3.2
+- @BlupBlurp fixed a couple Pokemon with incorrect data
+
 0.4.3.1 11-22-2025
  More credit to @BlupBlurp
 - Added a popup for Pokemon unavailable in Lumi (the ones that appear as Ditto)
